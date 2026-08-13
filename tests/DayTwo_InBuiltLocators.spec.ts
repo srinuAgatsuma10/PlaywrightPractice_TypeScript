@@ -33,7 +33,7 @@ test("Playwright Inbuilt Locators", async ({page}) =>{
     //Locate getByTitle()
     let button:Locator = page.getByTitle("Click to save your changes")
     if(await button.isEnabled()){
-        button.click()
+        await button.click()
     }
 
     // Locate getByTestId
